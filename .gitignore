@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+db/query_logs.db
+.DS_Store

@@ -1,0 +1,11 @@
+fastapi[standard]
+uvicorn
+langchain
+langchain-community
+langchain-huggingface
+langchain-ollama
+chromadb
+pypdf
+sentence-transformers
+pandas
+sqlite-utils
